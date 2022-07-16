@@ -1,4 +1,4 @@
-# branch 이름 작성 규칙
+## branch 이름 작성 규칙
    - issue number - issue name
 ex) 16-defining-development-rules
 
